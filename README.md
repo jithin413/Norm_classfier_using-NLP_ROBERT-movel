@@ -13,3 +13,8 @@ Results and Analysis
 Bonus:
 If a sentence is a norm, then which culture does it belong to ? 
 norm → culture label (USA, India, Japan, universal, etc.)
+
+
+## Authors
+- Marupatla Jithin
+- Umesh Nehete
